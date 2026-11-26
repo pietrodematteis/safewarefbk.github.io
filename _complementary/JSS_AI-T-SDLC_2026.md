@@ -1,7 +1,7 @@
 ---
 title: AI-T-SDLC
 subtitle: An Approach for the Software Development Life-Cycle of Trustworthy AI Systems
-paper: JSS2026_status
+paper: JSS2026
 
 people:
     - LucaPiras
@@ -11,5 +11,5 @@ people:
       
 ---
 
-**Reproducibility**:
-All material included into the replication package.
+**Replication package**:
+All replication package material is available [**here**](https://github.com/safewarefbk/ai-t-sdlc-jss26).
